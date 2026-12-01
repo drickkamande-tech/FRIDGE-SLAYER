@@ -21,7 +21,7 @@ A refrigeration security research.
 ## Installation
 
 ```bash
-git clone YOUR_GITHUB_REPOSITORY
+git clone https://github.com/drickkamande-tech/FRIDGE-SLAYER
 cd FRIDGE-SLAYER
 ```
 
